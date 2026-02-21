@@ -1,7 +1,8 @@
 {
-  "name": "vite_react_shadcn_ts",
+  "name": "app-frontend",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "React + TypeScript + Vite + Tailwind frontend template",
   "type": "module",
   "scripts": {
     "dev": "vite",
